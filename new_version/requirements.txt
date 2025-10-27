@@ -1,0 +1,6 @@
+streamlit
+pandas
+cryptography
+altair
+plotly
+numpy
